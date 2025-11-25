@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Testimonies — Faith Heroic Generation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#2575fc;
+      --secondary:#6a11cb;
+      --container:1100px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:#ffffff;
+      color:#0b1a2b;
+    }
+
+    .container{
+      max-width:var(--container);
+      margin:0 auto;
+      padding:1.2rem;
+    }
+
+    /* HEADER */
+    header{
+      position:sticky;
+      top:0;
+      background:rgba(255,255,255,0.95);
+      padding:.7rem 0;
+      z-index:100;
+      box-shadow:0 6px 20px rgba(0,0,0,0.05);
+    }
+
+    nav{
+      display:flex;
+      align-items:center;
+      gap:1rem;
+    }
+
+    nav a{
+      font-weight:600;
+      text-decoration:none;
+      color:#0b1a2b;
+      padding:.5rem .8rem;
+      border-radius:8px;
+      transition:.25s;
+    }
+
+    nav a:hover{
+      background:linear-gradient(135deg,var(--secondary),var(--primary));
+      color:#fff;
+    }
+
+    /* HERO */
+    .hero{
+      background:linear-gradient(135deg,#6a11cb,#2575fc);
+      color:#fff;
+      padding:2.2rem 0;
+      border-radius:0 0 16px 16px;
+      text-align:center;
+      animation:fadeInUp .8s ease-out forwards;
+    }
+
+    .hero h1{
+      font-size:2.2rem;
+      margin:0 0 .5rem;
+      font-weight:700;
+    }
+
+    /* MAIN GRID */
+    .test-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:1.5rem;
+      margin-top:1.6rem;
+    }
+
+    /* TESTIMONIAL CARD */
+    .testimonial{
+      background:#fff;
+      padding:1.5rem;
+      border-radius:14px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.06);
+      animation:fadeInUp .8s ease-out;
+    }
+
+    .testimonial blockquote{
+      font-size:1.1rem;
+      line-height:1.6;
+      margin:0;
+      font-weight:500;
+    }
+
+    .meta{
+      margin-top:1rem;
+      font-weight:700;
+      color:#333;
+    }
+
+    /* CONTROLS */
+    .controls button{
+      padding:.55rem .85rem;
+      border:none;
+      border-radius:8px;
+      font-weight:600;
+      cursor:pointer;
+      transition:.3s;
+      margin-right:.5rem;
+    }
+
+    #prev{
+      background:#edf1ff;
+      color:#333;
+    }
+    #prev:hover{
+      background:#d9e2ff;
+    }
+
+    #next{
+      background:var(--primary);
+      color:#fff;
+    }
+    #next:hover{
+      background:#0f5fde;
+    }
+
+    /* HIGHLIGHTS */
+    aside{
+      background:#fff;
+      padding:1.5rem;
+      border-radius:14px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.06);
+      animation:fadeInUp .9s ease-out;
+    }
+
+    aside h3{
+      margin-top:0;
+      font-size:1.3rem;
+      font-weight:700;
+    }
+
+    .thumbs{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(130px, 1fr));
+      gap:.8rem;
+      margin-top:1rem;
+    }
+
+    .thumbs img{
+      width:100%;
+      height:150px;
+      object-fit:cover;
+      border-radius:12px;
+      transition:transform .3s;
+      animation:zoomIn .7s ease-out;
+    }
+
+    .thumbs img:hover{
+      transform:scale(1.08);
+    }
+
+    aside p{
+      margin-top:1rem;
+      line-height:1.6;
+      color:#444;
+    }
+
+    /* FOOTER */
+    footer{
+      margin-top:2rem;
+      padding:1.2rem 0;
+      background:linear-gradient(135deg,#6a11cb,#2575fc);
+      color:#fff;
+      text-align:center;
+      border-radius:16px 16px 0 0;
+      animation:fadeIn .9s ease-out;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+      .test-grid{
+        grid-template-columns:1fr;
+      }
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeInUp{
+      from{opacity:0;transform:translateY(25px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    @keyframes zoomIn{
+      from{opacity:0;transform:scale(.7)}
+      to{opacity:1;transform:scale(1)}
+    }
+    @keyframes fadeIn{
+      from{opacity:0}
+      to{opacity:1}
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div><strong>Faith Heroic Generation</strong></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="testimonies.html">Testimonies</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1>Success Stories That Inspire</h1>
+      <p>Real lives transformed through mentorship, innovation, and faith-driven empowerment.</p>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <div class="test-grid">
+
+      <!-- LEFT: Rotating Testimonial -->
+      <div class="testimonial" id="testimonialCard">
+        <blockquote id="quote">"FHG helped me find clients and build a sustainable freelance income."</blockquote>
+        <div class="meta" id="who">— Amina, Freelance Designer</div>
+
+        <div class="controls" style="margin-top:1.1rem">
+          <button id="prev">Prev</button>
+          <button id="next">Next</button>
+        </div>
+      </div>
+
+      <!-- RIGHT: Highlight Gallery -->
+      <aside>
+        <h3>Member Highlights</h3>
+
+        <div class="thumbs">
+          <img src="obim1.jpg" alt="">
+          <img src="obim2.jpg" alt="">
+          <img src="obim3.jpg" alt="">
+          <img src="obim4.jpg" alt="">
+          <img src="obim5.jpg" alt="">
+          <img src="obim6.jpg" alt="">
+        </div>
+
+        <p>
+          These photos capture members during project launches, presentations,
+          skill-building workshops, and real freelance delivery moments.
+          Each story represents dedication, faith, and the hunger to grow.
+        </p>
+      </aside>
+
+    </div>
+
+    <section style="margin-top:2rem">
+      <h2 style="font-weight:700;font-size:1.6rem;margin-bottom:.7rem">More Member Experiences</h2>
+
+      <p style="line-height:1.7;color:#333">
+        At Faith Heroic Generation (FHG), we believe transformation is not a promise—it's a process.
+        Members who join our programs gain clarity, digital competence, leadership strength, and
+        the confidence to build sustainable careers or businesses.  
+        <br><br>
+        Many graduates now work remotely for international clients, run micro-enterprises,
+        lead community-focused initiatives, or serve as mentors to new cohorts.
+        Every testimony is evidence that faith, combined with skill and vision,
+        can change any young person’s future forever.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Faith Heroic Generation — Empowering Visionary Leaders
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const data = [
+      { q:"FHG gave me the skills to start freelancing and land my first clients.", a:"— Amina, Freelance Designer" },
+      { q:"The accelerator helped us validate our idea and pitch to investors.", a:"— Tunde, Founder" },
+      { q:"Mentorship turned my side hustle into a small agency.", a:"— Daniel, Creative Director" },
+      { q:"Faith + skills gave me clarity to lead my community project.", a:"— Grace, Community Leader" }
+    ];
+
+    let i = 0;
+    const quote = document.getElementById('quote');
+    const who = document.getElementById('who');
+
+    function show(n){
+      quote.style.opacity=0;
+      who.style.opacity=0;
+
+      setTimeout(()=>{
+        quote.textContent = `"${data[n].q}"`;
+        who.textContent = data[n].a;
+        quote.style.opacity=1;
+        who.style.opacity=1;
+      },250);
+    }
+
+    document.getElementById('next').onclick = ()=>{ i=(i+1)%data.length; show(i); };
+    document.getElementById('prev').onclick = ()=>{ i=(i-1+data.length)%data.length; show(i); };
+
+    setInterval(()=>{ i=(i+1)%data.length; show(i); },7000);
+  </script>
+
+</body>
+</html>

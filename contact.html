@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Faith Heroic Generation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2575fc;--secondary:#6a11cb;--container:1100px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:'Poppins',sans-serif;background:#fff;color:#0b1a2b}
+    .container{max-width:var(--container);margin:0 auto;padding:1.1rem}
+    header{position:sticky;top:0;background:rgba(255,255,255,0.92);padding:.6rem 0;z-index:80;box-shadow:0 6px 18px rgba(10,20,40,0.04)}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    nav a{margin-left:.6rem;text-decoration:none;font-weight:600;color:#0b1a2b;padding:.45rem .6rem;border-radius:8px}
+    nav a:hover{background:linear-gradient(90deg,var(--secondary),var(--primary));color:#fff}
+
+    .hero{background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;padding:1.8rem;border-radius:0 0 14px 14px}
+    .contact-grid{display:grid;grid-template-columns:1fr 380px;gap:1rem;margin-top:1rem}
+    .card{background:#fff;border-radius:12px;padding:1rem;box-shadow:0 12px 36px rgba(12,20,60,0.06)}
+    .input,textarea{width:100%;padding:.65rem;border-radius:8px;border:1px solid #e9f1ff;margin-top:.5rem}
+    .btn{display:inline-block;padding:.65rem 1rem;border-radius:10px;background:linear-gradient(90deg,#6a11cb,#2575fc);color:#fff;text-decoration:none;border:0;font-weight:700}
+    .whatsapp{display:flex;gap:.6rem;align-items:center;padding:.6rem;border-radius:12px;background:linear-gradient(90deg,#eafff3,#f3fff9);margin-top:1rem}
+    @media (max-width:960px){.contact-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div><strong>Faith Heroic Generation</strong></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="testimonies.html">Testimonies</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Questions, partnerships or cohort applications — get in touch via WhatsApp or email.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="contact-grid">
+      <div class="card">
+        <h3>Send a Message</h3>
+        <form id="contactForm">
+          <label for="name">Full name</label>
+          <input id="name" class="input" required placeholder="Your name">
+
+          <label for="email">Email</label>
+          <input id="email" class="input" type="email" required placeholder="you@example.com">
+
+          <label for="message">Message</label>
+          <textarea id="message" class="input" rows="6" required placeholder="How can we help?"></textarea>
+
+          <div style="margin-top:.8rem">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" style="margin-left:.5rem;padding:.55rem .9rem;border-radius:8px;border:1px solid #e6eefc;background:#fff">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="card">
+        <h3>Quick Contact</h3>
+        <p><strong>Email:</strong> hello@faithheroic.org</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.link/x8h9p2" target="_blank" style="color:var(--primary)">Start chat</a></p>
+
+        <div class="whatsapp" aria-hidden="false">
+          <img src="hero.jpg" alt="whatsapp" style="width:64px;height:64px;border-radius:10px;object-fit:cover">
+          <div>
+            <strong>Chat with our team</strong>
+            <div style="font-size:.95rem;color:#334">Fast responses during working hours.</div>
+            <div style="margin-top:.5rem"><a class="btn" href="https://wa.link/x8h9p2" target="_blank">Open WhatsApp</a></div>
+          </div>
+        </div>
+
+        <div style="margin-top:1rem">
+          <h4>Office</h4>
+          <p>Remote-first • Community hubs in partner cities</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer style="margin-top:1.25rem;padding:1rem;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;border-radius:12px 12px 0 0">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>© 2025 Faith Heroic Generation</div>
+      <div><a href="index.html" style="color:#fff;text-decoration:underline">Back to home</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit',(e)=>{
+      e.preventDefault();
+      alert('Thanks — your message was sent. We will respond within 48 hours.');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

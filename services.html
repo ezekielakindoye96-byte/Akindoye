@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services — Faith Heroic Generation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2575fc;--secondary:#6a11cb;--container:1100px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:'Poppins',sans-serif;color:#0b1a2b;background:#fff}
+    .container{max-width:var(--container);margin:0 auto;padding:1.1rem}
+    header{position:sticky;top:0;background:rgba(255,255,255,0.92);z-index:80;padding:.6rem 0;box-shadow:0 6px 18px rgba(10,20,40,0.04)}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    nav a{margin-left:.6rem;text-decoration:none;font-weight:600;color:#0b1a2b;padding:.45rem .6rem;border-radius:8px}
+    nav a:hover{background:linear-gradient(90deg,var(--secondary),var(--primary));color:#fff;transform:translateY(-3px)}
+
+    .hero{background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;padding:2rem;border-radius:0 0 14px 14px}
+    .hero h1{margin:0}
+
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+    .service{background:#fff;border-radius:12px;padding:1rem;box-shadow:0 12px 36px rgba(12,20,60,0.06);transition:transform .22s}
+    .service:hover{transform:translateY(-8px);box-shadow:0 24px 64px rgba(37,117,252,0.08)}
+    .service h3{margin:0 0 .5rem}
+
+    footer{margin-top:2rem;padding:1rem;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;border-radius:12px 12px 0 0;animation:footerFade .8s both}
+    @media (max-width:1000px){.services{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:680px){.services{grid-template-columns:1fr}}
+    @keyframes footerFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div><strong>Faith Heroic Generation</strong></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="testimonies.html">Testimonies</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Programs & Services</h1>
+      <p>Hands-on, faith-centered programs that lead to income, impact and leadership.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:flex-start">
+      <div style="flex:1;min-width:260px">
+        <h2>What we offer</h2>
+        <p>Each program includes practical projects, mentorship and real-world outcomes.</p>
+      </div>
+      <div style="width:320px">
+        <a href="contact.html" style="display:inline-block;padding:.6rem .9rem;border-radius:10px;background:#2575fc;color:#fff;text-decoration:none">Apply</a>
+      </div>
+    </div>
+
+    <section class="services" aria-live="polite">
+      <article class="service">
+        <h3>Freelancing Academy</h3>
+        <p>Client acquisition, pricing, portfolio building, and ongoing support to land and keep clients on global platforms.</p>
+      </article>
+
+      <article class="service">
+        <h3>Digital Skill Empowerment</h3>
+        <p>Graphic design, content creation, social media marketing, and basic web foundations — all project-based.</p>
+      </article>
+
+      <article class="service">
+        <h3>Leadership Workshops</h3>
+        <p>Decision-making, public speaking, ethics and team leadership to shape community leaders.</p>
+      </article>
+
+      <article class="service">
+        <h3>Mentorship Hub</h3>
+        <p>One-to-one coaching, accountability circles and progress tracking to convert learning into income.</p>
+      </article>
+
+      <article class="service">
+        <h3>Entrepreneurship Accelerator</h3>
+        <p>Idea validation, MVP building, pitch prep and access to seed networks to test and launch ventures.</p>
+      </article>
+
+      <article class="service">
+        <h3>Faith & Personal Growth Academy</h3>
+        <p>Spiritual formation, resilience training and purpose coaching to help participants lead whole lives.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>© 2025 Faith Heroic Generation</div>
+      <div><a href="contact.html" style="color:#fff;text-decoration:underline">Contact</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // simple reveal
+    const items = document.querySelectorAll('.service');
+    items.forEach((it,i)=>{ it.style.opacity=0; it.style.transform='translateY(12px)'; setTimeout(()=>{ it.style.transition='all .6s ease'; it.style.opacity=1; it.style.transform='none'; }, 120 + i*90); });
+  </script>
+</body>
+</html>

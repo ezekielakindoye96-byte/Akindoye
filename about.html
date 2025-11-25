@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Faith Heroic Generation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#2575fc;--secondary:#6a11cb;--accent:#fff;--container:1100px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:'Poppins',sans-serif;background:#fff;color:#0b1a2b}
+    .container{max-width:var(--container);margin:0 auto;padding:1.1rem}
+    header{position:sticky;top:0;background:rgba(255,255,255,0.92);backdrop-filter:blur(6px);z-index:80;padding:.6rem 0;box-shadow:0 6px 18px rgba(10,20,40,0.04)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;gap:.6rem;align-items:center}
+    .brand img{width:48px;height:48px;border-radius:10px;animation:logoFloat 9s linear infinite}
+    nav ul{display:flex;gap:.5rem;list-style:none;margin:0;padding:0}
+    nav a{padding:.45rem .7rem;border-radius:8px;text-decoration:none;color:#0b1a2b;font-weight:600}
+    nav a:hover{background:linear-gradient(90deg,var(--secondary),var(--primary));color:#fff;transform:translateY(-3px)}
+
+    .hero{background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;padding:2.4rem;border-radius:0 0 14px 14px;animation:fadeInUp .8s both}
+    .hero h1{margin:0;font-size:1.6rem}
+    .hero p{margin:.6rem 0 0;max-width:64ch}
+
+    .about-grid{display:grid;grid-template-columns:2fr 1fr;gap:1rem;margin-top:1.2rem}
+    .card{background:#fff;border-radius:12px;padding:1rem;box-shadow:0 12px 36px rgba(12,20,60,0.06)}
+    .vision{background:linear-gradient(135deg,#fff,#f6f9ff);border-radius:12px;padding:1rem}
+
+    .values{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.9rem;margin-top:1rem}
+    .value{background:linear-gradient(135deg, rgba(98,52,236,0.06), rgba(37,117,252,0.04));padding:1rem;border-radius:12px;transition:transform .22s}
+    .value:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(37,117,252,0.06)}
+
+    footer{margin-top:2rem;padding:1rem;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;border-radius:12px 12px 0 0;animation:footerFade .8s both}
+    @media (max-width:900px){.about-grid{grid-template-columns:1fr}}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes logoFloat{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+    @keyframes footerFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="kkk.webp" alt="logo">
+        <div><strong>Faith Heroic Generation</strong></div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="testimonies.html">Testimonies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>About Faith Heroic Generation</h1>
+      <p>We are a youth-driven empowerment movement focused on transforming lives through digital skills, entrepreneurship, leadership training and faith-based mentorship.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="about-grid">
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>Equip young people with market-ready digital skills, entrepreneurial know-how, and spiritual formation so they become self-reliant, ethical leaders who create meaningful impact.</p>
+
+        <h4 style="margin-top:1rem">How we operate</h4>
+        <ul>
+          <li>Project-based learning with portfolio outcomes</li>
+          <li>Mentorship circles and one-to-one coaching</li>
+          <li>Access to small grants, networks and practical pitching experience</li>
+        </ul>
+      </div>
+
+      <aside class="vision card">
+        <h3>Our Vision for the Next Generation</h3>
+        <p>To see a generation using technology and creativity to solve local problems, build dignified income, and lead with faith and integrity.</p>
+        <p style="margin-top:.8rem"><a href="services.html" style="display:inline-block;padding:.6rem .9rem;border-radius:10px;background:#2575fc;color:#fff;text-decoration:none">See Programs</a></p>
+      </aside>
+    </div>
+
+    <h3 style="margin-top:1.2rem">Core Values</h3>
+    <div class="values">
+      <div class="value"><strong>Integrity</strong><div>Truthfulness and accountability in all we do.</div></div>
+      <div class="value"><strong>Innovation</strong><div>Creative use of technology for social impact.</div></div>
+      <div class="value"><strong>Leadership</strong><div>Raising purposeful and disciplined leaders.</div></div>
+      <div class="value"><strong>Faith</strong><div>Spiritual grounding that informs action.</div></div>
+      <div class="value"><strong>Excellence</strong><div>High standards in learning and delivery.</div></div>
+      <div class="value"><strong>Collaboration</strong><div>Partnering to increase impact.</div></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>© 2025 Faith Heroic Generation</div>
+      <div><a href="contact.html" style="color:#fff;text-decoration:underline">Get in touch</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // simple scroll reveal for about page
+    const obs = new IntersectionObserver((entries)=> {
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.style.opacity=1; e.target.style.transform='none'; obs.unobserve(e.target); }});
+    },{threshold:0.12});
+
+    document.querySelectorAll('.card, .vision, .value').forEach(el=>{
+      el.style.opacity=0; el.style.transform='translateY(12px)'; obs.observe(el);
+    });
+  </script>
+</body>
+</html>
